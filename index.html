@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paolo Vilcapoma — Data Engineer / DevOps</title>
+  <meta name="description" content="Ingeniero de Datos en Lima, Perú. Data pipelines end-to-end en AWS y Azure: ETL con Glue, infra as code con CDK y Terraform, y deploys automáticos por CI/CD.">
+  <link rel="icon" type="image/png" href="img/avatar.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://paolovf123.github.io/">
+  <meta property="og:title" content="Paolo Vilcapoma — Data Engineer / DevOps">
+  <meta property="og:description" content="Data pipelines end-to-end en la nube: ETL con Glue, infra as code con CDK y Terraform, y deploys automáticos por CI/CD.">
+  <meta property="og:image" content="https://paolovf123.github.io/img/social-preview.png">
+  <meta property="og:locale" content="es_PE">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=3">
+</head>
+<body>
+
+<canvas id="lienzo" aria-hidden="true"></canvas>
+
+<div class="pagina">
+
+  <header class="cabecera">
+    <div class="cabecera-interior">
+      <div class="marca">
+        <span class="marca-punto" aria-hidden="true"></span>
+        <span class="marca-texto">paolo<span class="marca-sufijo">.vilcapoma</span></span>
+      </div>
+      <div class="cabecera-derecha">
+        <nav class="nav">
+          <a href="#proyectos">Proyectos</a>
+          <a href="#experiencia">Experiencia</a>
+          <a href="#stack">Stack</a>
+          <a class="boton-cv" href="cv/CV.pdf" target="_blank" rel="noopener">CV.pdf ↓</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero contenedor">
+    <div class="badge-disponible">
+      <span class="badge-punto" aria-hidden="true"></span>
+      Disponible para proyectos de data &amp; cloud
+    </div>
+    <h1>Paolo Vilcapoma Flores</h1>
+    <p class="hero-lead">Ingeniero de Datos. Parto de una idea simple: los datos solo valen cuando llegan confiables a quien decide. Construyo data pipelines end‑to‑end en la nube — infra as code, CI/CD y monitoreo desde el día uno — para que del raw data al dashboard todo se sostenga solo y el equipo piense en el negocio, no en el pipeline.</p>
+    <div class="chip-multicloud">
+      <img src="logos/aws.svg" alt="AWS" width="34" height="34" onerror="this.style.display='none'">
+      <span class="chip-mas">+</span>
+      <span class="chip-azure"><img src="logos/azure.svg" alt="" width="22" height="22" onerror="this.style.display='none'"></span>
+    </div>
+    <div class="contactos">
+      <a href="https://github.com/paolovf123" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/paolo-vilcapoma-flores-bb54622a8/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="mailto:paolovilcapomaflores@gmail.com">paolovilcapomaflores@gmail.com</a>
+    </div>
+  </section>
+
+  <section class="contenedor seccion">
+    <div class="panel tarjeta-pipeline">
+      <div class="pipeline-cabecera">
+        <span>pipeline de datos · end‑to‑end · <span id="nube-activa" class="nube-activa">aws</span></span>
+        <span class="pipeline-estado">● running</span>
+      </div>
+      <div class="pipeline-scroll">
+        <div class="pipeline-grid">
+          <div class="pipeline-linea" aria-hidden="true"></div>
+          <div class="pipeline-nodo">
+            <div class="pipeline-icono">SRC</div>
+            <div class="pipeline-info"><div class="pipeline-nombre">Fuentes</div><div class="pipeline-rol">APIs · CRM · archivos</div></div>
+          </div>
+          <div class="pipeline-nodo">
+            <div class="pipeline-icono">RAW</div>
+            <div class="pipeline-info"><div class="pipeline-nombre">Ingesta</div><div class="pipeline-rol servicio-nube" data-aws="Amazon S3" data-azure="Data Lake Storage">Amazon S3</div></div>
+          </div>
+          <div class="pipeline-nodo">
+            <div class="pipeline-icono">ETL</div>
+            <div class="pipeline-info"><div class="pipeline-nombre">Transformación</div><div class="pipeline-rol servicio-nube" data-aws="AWS Glue" data-azure="Data Factory">AWS Glue</div></div>
+          </div>
+          <div class="pipeline-nodo">
+            <div class="pipeline-icono">DW</div>
+            <div class="pipeline-info"><div class="pipeline-nombre">Almacén analítico</div><div class="pipeline-rol servicio-nube" data-aws="Amazon Redshift" data-azure="Synapse Analytics">Amazon Redshift</div></div>
+          </div>
+          <div class="pipeline-nodo">
+            <div class="pipeline-icono">BI</div>
+            <div class="pipeline-info"><div class="pipeline-nombre">Consumo</div><div class="pipeline-rol servicio-nube" data-aws="Amazon Athena" data-azure="Power BI">Amazon Athena</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="proyectos" class="contenedor seccion">
+    <div class="seccion-cabecera">
+      <span class="seccion-numero">01</span>
+      <h2>Proyectos relevantes</h2>
+      <div class="seccion-regla" aria-hidden="true"></div>
+      <a class="seccion-link" href="https://github.com/paolovf123?tab=repositories" target="_blank" rel="noopener">todos los repos ↗</a>
+    </div>
+    <div class="proyectos-grid">
+
+      <article class="panel proyecto">
+        <div class="proyecto-meta"><span class="proyecto-tipo">DevOps / IaC</span><span>2025</span></div>
+        <h3>Pipeline CI/CD para Data Lake en AWS</h3>
+        <p class="proyecto-desc">Un data lake multiaccount cuyos despliegues dependían de pasos manuales y ramas desalineadas. Rediseñé el pipeline CDK auto‑mutante para que cada cambio aprobado llegue solo, y de forma segura, a los tres ambientes.</p>
+        <div class="proyecto-detalle">
+          <div class="detalle-item"><span aria-hidden="true">›</span><span>La rama de despliegue vivía en develop y frenaba los releases: la migré a main sin interrumpir dev / staging / prod ni perder el historial de stacks.</span></div>
+          <div class="detalle-item"><span aria-hidden="true">›</span><span>Los stacks acumulaban drift entre lo declarado y lo desplegado: lo eliminé con cdk destroy controlado y redespliegue incremental, con rollbacks seguros.</span></div>
+          <div class="detalle-item"><span aria-hidden="true">›</span><span>Cada quien versionaba a su manera: estandaricé GitFlow con protección de ramas y revisión de PR obligatoria para un equipo de 5 personas.</span></div>
+          <div class="proyecto-impacto">Impacto · Despliegues reproducibles en 3 ambientes</div>
+        </div>
+        <div class="proyecto-tecnologias">
+          <div class="tecnologias-label">Tecnologías</div>
+          <div class="chips"><span>AWS CDK</span><span>GitHub Actions</span><span>CloudFormation</span><span>Multiaccount</span></div>
+        </div>
+      </article>
+
+      <article class="panel proyecto">
+        <div class="proyecto-meta"><span class="proyecto-tipo">Data Engineering</span><span>2025</span></div>
+        <h3>Integración HubSpot → S3 con AppFlow</h3>
+        <p class="proyecto-desc">La sincronización del CRM corría sobre Lambdas propias: cada cambio en el API de HubSpot rompía algo y el mantenimiento era constante. La reemplacé por una arquitectura event‑driven administrada con Amazon AppFlow.</p>
+        <div class="proyecto-detalle">
+          <div class="detalle-item"><span aria-hidden="true">›</span><span>La ingesta estaba acoplada al data lake y los errores se propagaban en cadena: la desacoplé con EventBridge para procesar cada evento del CRM de forma independiente.</span></div>
+          <div class="detalle-item"><span aria-hidden="true">›</span><span>AppFlow no propaga eliminaciones de registros de forma nativa: diseñé un workaround para detectarlas y mantener el data lake consistente con el CRM.</span></div>
+          <div class="detalle-item"><span aria-hidden="true">›</span><span>Cientos de líneas de código propio pasaron a ser configuración administrada: menos bugs, menos mantenimiento y menos superficie de fallo.</span></div>
+          <div class="proyecto-impacto">Impacto · Ingesta CRM sin código a mantener</div>
+        </div>
+        <div class="proyecto-tecnologias">
+          <div class="tecnologias-label">Tecnologías</div>
+          <div class="chips"><span>AppFlow</span><span>EventBridge</span><span>S3</span><span>Lambda</span></div>
+        </div>
+      </article>
+
+      <article class="panel proyecto">
+        <div class="proyecto-meta"><span class="proyecto-tipo">Data Engineering</span><span>2025</span></div>
+        <h3>Data lake multiambiente en AWS</h3>
+        <p class="proyecto-desc">El equipo de Data Science necesitaba datos confiables sin depender de extracciones manuales. Construí los pipelines end‑to‑end — Glue, S3, Redshift y Athena — que convierten fuentes dispersas en capas listas para el análisis.</p>
+        <div class="proyecto-detalle">
+          <div class="detalle-item"><span aria-hidden="true">›</span><span>Los datos llegaban desordenados desde APIs REST y archivos planos: los organicé en capas raw / staging / curated en S3, cada una con un contrato claro.</span></div>
+          <div class="detalle-item"><span aria-hidden="true">›</span><span>El streaming y el catálogo vivían aislados del lake: integré Amazon MSK y Databricks Unity Catalog para unificar acceso y gobernanza.</span></div>
+          <div class="detalle-item"><span aria-hidden="true">›</span><span>Las fuentes externas fallan: agregué monitoreo de jobs y reintentos automáticos para que un error puntual no detenga el pipeline ni corrompa datos.</span></div>
+          <div class="proyecto-impacto">Impacto · Base analítica para 5 data scientists</div>
+        </div>
+        <div class="proyecto-tecnologias">
+          <div class="tecnologias-label">Tecnologías</div>
+          <div class="chips"><span>Glue</span><span>S3</span><span>Redshift</span><span>Athena</span><span>MSK</span></div>
+        </div>
+      </article>
+
+      <article class="panel proyecto">
+        <div class="proyecto-meta"><span class="proyecto-tipo">Software / IA</span><span>2025</span></div>
+        <h3>Agente SQL conversacional</h3>
+        <p class="proyecto-desc">Consultar la base de datos exigía saber SQL, y las respuestas de un LLM no se podían auditar. Construí un agente que responde preguntas en lenguaje natural — por texto o voz — dejando rastro verificable de cada paso.</p>
+        <div class="proyecto-detalle">
+          <div class="detalle-item"><span aria-hidden="true">›</span><span>¿De dónde salió esta respuesta? Un esquema de 5 tablas (sesiones → turnos → ejecuciones SQL, pasos del agente y transcripciones) registra el camino completo.</span></div>
+          <div class="detalle-item"><span aria-hidden="true">›</span><span>Para consultar sin teclado: transcripción de voz con Whisper integrada al flujo del agente.</span></div>
+          <div class="detalle-item"><span aria-hidden="true">›</span><span>Cada SQL se guarda antes y después de ejecutarse: si el agente se equivoca, se ve exactamente dónde y por qué.</span></div>
+          <div class="proyecto-impacto">Impacto · Consultas auditables de punta a punta</div>
+        </div>
+        <div class="proyecto-tecnologias">
+          <div class="tecnologias-label">Tecnologías</div>
+          <div class="chips"><span>Python</span><span>PostgreSQL</span><span>Whisper</span><span>LLM</span></div>
+        </div>
+      </article>
+
+      <article class="panel proyecto">
+        <div class="proyecto-meta"><span class="proyecto-tipo">Software / Full‑stack</span><span>2022</span></div>
+        <h3>API REST con Spring Boot + React</h3>
+        <p class="proyecto-desc">Proyecto full‑stack para dominar la arquitectura de microservicios de punta a punta: servicios de dominio Cliente y Producto, un BFF que los orquesta y un frontend en React.js.</p>
+        <div class="proyecto-detalle">
+          <div class="detalle-item"><span aria-hidden="true">›</span><span>El frontend no debía conocer cada microservicio: el patrón BFF agrega las respuestas de dominio en una sola API pensada para la UI.</span></div>
+          <div class="detalle-item"><span aria-hidden="true">›</span><span>Acceso controlado de extremo a extremo: autenticación y autorización con Spring Security.</span></div>
+          <div class="detalle-item"><span aria-hidden="true">›</span><span>Las llamadas entre servicios no debían bloquear: consumo reactivo con WebFlux sobre persistencia en MySQL.</span></div>
+          <div class="proyecto-impacto">Impacto · Arquitectura de microservicios completa</div>
+        </div>
+        <div class="proyecto-tecnologias">
+          <div class="tecnologias-label">Tecnologías</div>
+          <div class="chips"><span>Spring Boot</span><span>React.js</span><span>MySQL</span><span>WebFlux</span></div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="experiencia" class="contenedor seccion">
+    <div class="seccion-cabecera">
+      <span class="seccion-numero">02</span>
+      <h2>Experiencia</h2>
+      <div class="seccion-regla" aria-hidden="true"></div>
+    </div>
+
+    <div class="rol">
+      <div class="rol-izquierda">
+        <div class="rol-periodo">Ago 2025 — Actualidad</div>
+        <div class="rol-lugar">Lima, Perú</div>
+      </div>
+      <div>
+        <h3>Ingeniero de Datos</h3>
+        <div class="rol-empresa">Prestamype</div>
+        <ul class="logros">
+          <li><span aria-hidden="true">›</span><span>Diseño y mantenimiento de pipelines end‑to‑end en AWS con Glue (PythonShell y ETL), S3, Redshift y Athena sobre un data lake multiambiente.</span></li>
+          <li><span aria-hidden="true">›</span><span>Infraestructura como código con AWS CDK (TypeScript/Python), CloudFormation y Terraform, con pipelines CI/CD auto‑mutantes disparados desde GitHub Actions.</span></li>
+          <li><span aria-hidden="true">›</span><span>Liderazgo de la estrategia de ramas (GitFlow) para un equipo de 5 personas de Data Science: reglas de protección, flujo de PR y revisiones de código.</span></li>
+          <li><span aria-hidden="true">›</span><span>Integración de AppFlow (HubSpot → S3), EventBridge, Lambda, Databricks Unity Catalog y Amazon MSK.</span></li>
+          <li><span aria-hidden="true">›</span><span>Despliegue y resolución de incidencias en stacks CDK en dev / staging / prod, con rollbacks y redespliegues incrementales.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="rol">
+      <div class="rol-izquierda">
+        <div class="rol-periodo">Feb 2025 — Jul 2025</div>
+        <div class="rol-lugar">Lima, Perú</div>
+      </div>
+      <div>
+        <h3>Practicante de Ingeniería de Datos</h3>
+        <div class="rol-empresa">Prestamype</div>
+        <ul class="logros">
+          <li><span aria-hidden="true">›</span><span>Construcción y monitoreo de jobs Glue PythonShell para ingesta desde APIs REST y archivos planos hacia S3.</span></li>
+          <li><span aria-hidden="true">›</span><span>Migración de integraciones HubSpot desde arquitectura Lambda hacia un modelo event‑driven con AppFlow.</span></li>
+          <li><span aria-hidden="true">›</span><span>Mantenimiento de pipelines CI/CD en GitHub Actions: depuración de workflows y gestión de triggers auto‑mutantes.</span></li>
+          <li><span aria-hidden="true">›</span><span>Exploración de Apache Fineract para un producto de crédito hipotecario sobre arquitectura híbrida AWS (ECS + RDS + MSK).</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="stack" class="contenedor seccion">
+    <div class="seccion-cabecera">
+      <span class="seccion-numero">03</span>
+      <h2>Stack técnico</h2>
+      <div class="seccion-regla" aria-hidden="true"></div>
+    </div>
+    <div class="stack-fila"><div class="stack-grupo">Cloud y datos</div><div class="stack-items">AWS Glue · S3 · Redshift · Athena · Lambda · AppFlow · EventBridge · CDK · MSK · ECS · RDS · Databricks Unity Catalog</div></div>
+    <div class="stack-fila"><div class="stack-grupo">Lenguajes</div><div class="stack-items">Python · SQL · TypeScript · Java · JavaScript · C# · C++</div></div>
+    <div class="stack-fila"><div class="stack-grupo">DevOps y CI/CD</div><div class="stack-items">GitHub Actions · AWS CDK · Git (GitFlow) · Docker · Kubernetes · Jenkins · Jira</div></div>
+    <div class="stack-fila"><div class="stack-grupo">IaC y observabilidad</div><div class="stack-items">Terraform · CloudFormation · CloudWatch · Prometheus · Grafana · DevSecOps</div></div>
+    <div class="stack-fila"><div class="stack-grupo">Datos y ML</div><div class="stack-items">Pandas · NumPy · Scikit‑learn · Matplotlib · Seaborn</div></div>
+    <div class="stack-fila"><div class="stack-grupo">Desarrollo web</div><div class="stack-items">Spring Boot · React.js · Node.js · Angular · .NET · APIs REST</div></div>
+    <div class="stack-fila"><div class="stack-grupo">Herramientas</div><div class="stack-items">Linux / Bash · VS Code · PostgreSQL · MySQL</div></div>
+  </section>
+
+  <section id="cv" class="contenedor seccion">
+    <div class="seccion-cabecera">
+      <span class="seccion-numero">04</span>
+      <h2>Formación &amp; CV</h2>
+      <div class="seccion-regla" aria-hidden="true"></div>
+    </div>
+    <div class="cv-grid">
+      <div class="formacion-lista">
+        <div class="panel formacion">
+          <div class="formacion-cabecera"><h3>Diploma DevOps Engineer</h3><span class="formacion-anio">2026</span></div>
+          <div class="formacion-institucion">DMC — J&amp;J Data Mining Consulting</div>
+          <p class="formacion-detalle">CI/CD con GitHub Actions y Jenkins, Docker y Kubernetes, Terraform, observabilidad con Prometheus y Grafana, Azure DevOps y AWS DevOps, e introducción a MLOps.</p>
+        </div>
+        <div class="panel formacion">
+          <div class="formacion-cabecera"><h3>Licenciatura en Física</h3><span class="formacion-anio">2019 — 2025</span></div>
+          <div class="formacion-institucion">Universidad Nacional de Ingeniería (UNI)</div>
+          <p class="formacion-detalle">Base sólida en modelado matemático, álgebra lineal, análisis numérico y métodos computacionales aplicados a problemas de alta intensidad de datos.</p>
+        </div>
+        <div class="panel formacion">
+          <div class="formacion-cabecera"><h3>Certificaciones online</h3><span class="formacion-anio">2024 — 2025</span></div>
+          <div class="formacion-institucion">Platzi</div>
+          <p class="formacion-detalle">Ingeniería de Datos · Ciencia de Datos con Python · Backend Developer (.NET, Spring Boot) · Frontend Developer (React.js, Angular).</p>
+        </div>
+      </div>
+      <aside class="panel tarjeta-cv">
+        <div class="cv-label">Documento</div>
+        <h3>CV completo en PDF</h3>
+        <p class="cv-desc">Experiencia, certificaciones y proyectos en dos páginas.</p>
+        <a class="boton-descargar" href="cv/CV.pdf" target="_blank" rel="noopener">Descargar CV.pdf ↓</a>
+        <div class="cv-datos">
+          <div>Lima, Perú · GMT‑5</div>
+          <div>+51 900 688 498</div>
+          <div>Español nativo · Inglés básico</div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <footer class="pie">
+    <div class="pie-interior">
+      <div>
+        <div class="pie-titulo">¿Construimos algo en la nube?</div>
+        <a class="pie-email" href="mailto:paolovilcapomaflores@gmail.com">paolovilcapomaflores@gmail.com</a>
+      </div>
+      <div class="pie-derecha">
+        <div>© 2026 Paolo Vilcapoma Flores</div>
+        <div>Lima, Perú</div>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<script src="js/main.js?v=3"></script>
+</body>
+</html>
